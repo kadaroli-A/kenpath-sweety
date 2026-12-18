@@ -73,3 +73,13 @@ The React/Vite client calls the Express API on the same origin. The SQL schema s
 - There are exactly four allowed slots. One reading per slot makes a fifth entry impossible; the API explains the conflict. The report average is calculated from raw readings, not averaged daily averages.
 - I prioritized correct reports, transaction-safe uniqueness and scope isolation before optional features. With more time: add export and account deletion, add broader UI tests, and plan secure operations and independent privacy review before considering real use.
 - AI assistance was used to implement and test the assessment. The repo includes the data model, validation decisions and trade-offs for discussion.
+
+## Screenshots
+
+Captured from the working app with the synthetic seed account.
+
+- [Sign-in](docs/01-sign-in.png)
+- [Daily journal](docs/02-daily-journal.png)
+- [Duplicate-slot validation](docs/03-duplicate-validation.png)
+- [Previous-month report](docs/04-previous-month-report.png)
+- [Mobile journal](docs/05-mobile-journal.png)
