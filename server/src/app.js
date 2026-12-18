@@ -36,7 +36,7 @@ export function createApp({db,timeZone='Asia/Kolkata',clock=()=>new Date(),produ
       const expected=origin || req.protocol+'://'+req.get('host');
       if ((req.get('origin') && req.get('origin')!==expected) || req.get('sec-fetch-site')==='cross-site')
         return no(res,403,'This request came from a different site.');
-      if (['POST','PATCH'].includes(req.method) && !req.is('application/json'))
+      if (['POST','PATCH'].includes(req.method) && req.path!=='/auth/logout' && !req.is('application/json'))
         return no(res,415,'Use JSON for this request.');
     }
     next();

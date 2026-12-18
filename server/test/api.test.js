@@ -72,6 +72,6 @@ test('PostgreSQL integration: bcrypt auth, four-slot concurrency, reports, updat
   assert.deepEqual(empty.data.daily.readings,[]);
   assert.equal((await call(ac,'/readings/'+id,{method:'DELETE'})).status,204);
   assert.equal((await call(ac,'/readings?date=2026-10-15')).data.readings.length,3);
-  assert.equal((await call(ac,'/auth/logout',{body:{}})).status,204);
+  assert.equal((await call(ac,'/auth/logout',{method:'POST'})).status,204);
   assert.equal((await call(ac,'/auth/me')).status,401);
 });
